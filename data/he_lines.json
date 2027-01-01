@@ -1,0 +1,1447 @@
+{
+  "format_version": 1,
+  "status": "APPROVED_BY_SHIR_2026-12-29_FOR_THE_BOOK",
+  "language": "he",
+  "scope": "The Hebrew help line at the bottom of Danit's cloud. Her voice stays English.",
+  "sources": {
+    "story_f01": {
+      "path": "WORK/SOL_1/S100_b020/publish_tree/data/f01_book_v004.json",
+      "sha256": "141f6e09cfc5fc6c2982d1e3d7d7cbbf1ce1f705dc02ddc7f8b977099de80705",
+      "text_ids": [
+        "f01-title",
+        "f01-p01-s01",
+        "f01-p01-s02",
+        "f01-p02-s01",
+        "f01-p02-s02",
+        "f01-p02-s03",
+        "f01-p02-s04",
+        "f01-p03-s01",
+        "f01-p04-s01",
+        "f01-p04-s02",
+        "f01-p05-s01",
+        "f01-p06-s01",
+        "task-touch-grapes",
+        "task-touch-fox",
+        "task-did-he-get",
+        "task-order",
+        "task-tired",
+        "task-feel",
+        "task-eat",
+        "task-really-sour",
+        "task-call",
+        "f01-q1-cloud",
+        "f01-q2-cloud",
+        "opt-the-grapes",
+        "opt-the-tree",
+        "opt-high",
+        "opt-low",
+        "opt-yes",
+        "opt-no",
+        "opt-happy",
+        "opt-angry",
+        "opt-sweet",
+        "opt-sour",
+        "opt-cannot-reach",
+        "opt-they-are-sour",
+        "fb-well-done",
+        "fb-try-again",
+        "fb-the-end",
+        "word-fox",
+        "word-grapes",
+        "f01-p01-s01-b",
+        "f01-p01-s02-b",
+        "f01-p02-s01-b",
+        "f01-p02-s02-b",
+        "f01-p02-s03-b",
+        "f01-p02-s04-b",
+        "f01-p03-s01-b",
+        "f01-p04-s01-b",
+        "f01-p04-s02-b",
+        "f01-p05-s01-b",
+        "f01-p06-s01-b"
+      ],
+      "english_text_sha256": {
+        "f01-title": "afcc97a173d63a2255acf3063b363afa168a39ac74ee4f417edac373a22f0e80",
+        "f01-p01-s01": "7bb2348ff535925a2b40ed7180ae161d82717f07724791bec17d0d4e3c53572b",
+        "f01-p01-s02": "5ac054aa69a5fc237a2ee5af83f1e9be8f69722f41f23f1d6795f62071bada67",
+        "f01-p02-s01": "eebaeb380c581f7bb91b91533ba75865b6afb193504dc1f3994c3fc0e3a5f493",
+        "f01-p02-s02": "b56437f7113084c07972b52cdbe87e8270fb66ec748be438ebdb6969553c9c84",
+        "f01-p02-s03": "40c1f29e882db5fc102603e86e210e79a5b6d771be4263b1ae4df40f1225dfe1",
+        "f01-p02-s04": "94e89afd3b6e0a2366d92f6507b1b429b82c5382ce7650f87ff3e1f670bb3b62",
+        "f01-p03-s01": "8421edc46634fd926b0a50b63c2ea07715202e27a698a1ba54d4558fc1df3d22",
+        "f01-p04-s01": "bc6225f94f39bdd5479259361bc8e8db54ab909160ef167721b31da05b9234bb",
+        "f01-p04-s02": "a32ee5b4b264266014ba59992da09e166ee9cb429945294d40020d2397d2a337",
+        "f01-p05-s01": "ff8a55369f8bd42790aaf73ca33c126db58487f1e53f5d76d55dcb64bc44a0fc",
+        "f01-p06-s01": "1bd3479f4fdb75bbe009b8a96e0014035fa85cc1e8b714dcf20a93221b35d76c",
+        "task-touch-grapes": "be715e0bc5f1d9aeff85801fb1fbab2c2782fc33658d3c81513f5b360e38db1f",
+        "task-touch-fox": "fafe25f5bb7593ff15d6c092d8eef146bf205be4d3b5e82f1543a54f8a312f8d",
+        "task-did-he-get": "2a4ca3efc27943a85d791dc9cd5e0f4a3453ece88407a16d6035194cf1eacd24",
+        "task-order": "b3232dd7b82409c65ebd78ae05a2acb95ab65f6174251a5f93e23c1f1645851d",
+        "task-tired": "3ce4f331c196069a4243b4319c23529514d8514dd5284986eb7ee8d575676812",
+        "task-feel": "689b1085e585683ff4400c7da57ccf9e8744c2add5df0b0ebacfff1095b85092",
+        "task-eat": "6904eecd03f773e71a4083bfb931943ef691bcc56d8b8e8d63318108e1ea4882",
+        "task-really-sour": "8bbfc783674b5c3cfee21be9f833a3cf741d8de789d92d28d8184066819d1b8e",
+        "task-call": "55c9d4e35100a8971ad30d8074476c12e84adc2947ed4f9330a4c3e68392289f",
+        "f01-q1-cloud": "397d6c4a4544ee01c92100aeab2922617ec5896b9a547bb28f4de8a794d43a37",
+        "f01-q2-cloud": "e2583bce2d1aa2eb3bf4ad5be7e61628fb61acbaa50ae7ce28f096e9ff54ab9a",
+        "opt-the-grapes": "acf838c21b73e382abffb81d3250695e4cd0d578c4dc32882acb98322e455d83",
+        "opt-the-tree": "96939988099f7cf83548e625830d1a6c10172a4658ad9a86353a9f67fdb3a08b",
+        "opt-high": "6197bf313af954c7da0e140a3e5f7708944b66d20356af4d3d9464bb349641d0",
+        "opt-low": "f0dbe1534148e2ffe14f2c225c8d5d761b1854ea79ddbb5f4ad874a26f5a1198",
+        "opt-yes": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
+        "opt-no": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "opt-happy": "5f6482474bb96b5a11d48dd97e4d9cdaed0ab6e28bbecdc999891845570f153c",
+        "opt-angry": "20f590bc1a88b5d6fb7e5c8b39188ed8248f33dd2ba4ec59c0d5faeb4c7dc237",
+        "opt-sweet": "7a62b266b4b5dfe62eef7144071f964704dcc4e86e8fb56cb7bb62c1a45131da",
+        "opt-sour": "71e522d3f0b525599bdc901c4f0c892a0a4ac538629119c217df4dfe5f11f50f",
+        "opt-cannot-reach": "acdd0bfb86e46f13325140b5ae7687171643bc9f01204e3e4b015192a8aa057f",
+        "opt-they-are-sour": "edb8202c0378271b06f9989e21ba596303e0cddb8747da3ebdece36b180d5c65",
+        "fb-well-done": "107e58156875742963dac296aab24552fcb41ad39c8a68eb10c83c76e1354471",
+        "fb-try-again": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "fb-the-end": "0d20462f7e52d6188120f9d72f4876449d2f2bf19ad08b7fbfba3e80584fcb9e",
+        "word-fox": "776cb326ab0cd5f0a974c1b9606044d8485201f2db19cf8e3749bdee5f36e200",
+        "word-grapes": "8286ee4ea8f54f0276bcd4a125de6fd38a58534eebe24df396f05febeee3a91a",
+        "f01-p01-s01-b": "b7fd29fb75949f58c2646884b119f04d0c9eaffead53ab6c32b57d7baaac753f",
+        "f01-p01-s02-b": "f86b00666015656d6cebe3f81b3453495ec3f962a6f49ec2af4fa3cd62ca0b2e",
+        "f01-p02-s01-b": "441e24df6eaa01d6268c8aefd08fd8d4d5ad84d8bf69cb4cd566cbebf0b6f715",
+        "f01-p02-s02-b": "02b3747fdcafde8326aa8f4cf18747fd5a38ce7f723c0257ce8f99e7190c6080",
+        "f01-p02-s03-b": "c7779a738d58c26f3b836ca896fff73515243bf839c902fbdfd8517d91b1359a",
+        "f01-p02-s04-b": "b714495f608b797bfa0cfc0001002f2600febc23066806cd1d43ad81ca723f5e",
+        "f01-p03-s01-b": "d6a449394668f8938433f486d49c1729b6c6dc3a3dc300ad0f8c4a41539fd311",
+        "f01-p04-s01-b": "38d44366021a2eebd4babde49cf3d7d62d68e9d701dc6a850ef7838b00b5a35d",
+        "f01-p04-s02-b": "d898d8b852a998600f4fd80f9441eaedf326fff74dfa9d0d95a929589ab18371",
+        "f01-p05-s01-b": "6b24bcf92bfdd106f477a13304ffd0c8dd4d10be2050689904370bce79a1909a",
+        "f01-p06-s01-b": "5db0253ecf9095cdea549441af3b8e91f9ebfb0a356237fad7a16411e0ef8d03"
+      }
+    },
+    "story_f02": {
+      "path": "WORK/SOL_1/S100_b020/publish_tree/data/f02_book_v004.json",
+      "sha256": "4a712eb760162df9ce2171022f927595df3ed2a8158a83f2da5dd69383229f73",
+      "text_ids": [
+        "f02-title",
+        "f02-p01-s01",
+        "f02-p02-s01",
+        "f02-p03-s01",
+        "f02-p04-s01",
+        "f02-p04-s02",
+        "f02-p04-s03",
+        "f02-p05-s01",
+        "f02-p05-s02",
+        "f02-p06-s01",
+        "f02-p06-s02",
+        "f02-p07-s01",
+        "f02-p08-s01",
+        "f02-p08-s02",
+        "f02-p09-s01",
+        "f02-p09-s02",
+        "f02-p09-s03",
+        "f02-p10-s01",
+        "f02-p01-s01-b",
+        "f02-p02-s01-b",
+        "f02-p03-s01-b",
+        "f02-p04-s01-b",
+        "f02-p05-s01-b",
+        "f02-p06-s01-b",
+        "f02-p06-s02-b",
+        "f02-p07-s01-b",
+        "f02-p08-s01-b",
+        "f02-p08-s02-b",
+        "f02-p09-s01-b",
+        "f02-p10-s01-b",
+        "task-f02-p01-q",
+        "task-f02-p02-q",
+        "task-f02-p02-a01",
+        "task-f02-p02-a02",
+        "task-f02-p03-q",
+        "task-f02-p03-a01",
+        "task-f02-p03-a02",
+        "task-f02-p04-q",
+        "task-f02-p05-q",
+        "task-f02-p05-a01",
+        "task-f02-p05-a02",
+        "task-f02-p06-q",
+        "task-f02-p07-q",
+        "task-f02-p07-a01",
+        "task-f02-p07-a02",
+        "task-f02-p08-q",
+        "task-f02-p09-q",
+        "task-f02-p09-a01",
+        "task-f02-p09-a02",
+        "task-f02-p10-q",
+        "task-f02-p10-a01",
+        "task-f02-p10-a02",
+        "word-f02-lion",
+        "word-f02-mouse",
+        "word-f02-net",
+        "word-f02-rope",
+        "task-f02-order01-q",
+        "task-f02-order02-q",
+        "task-f02-feedback-correct",
+        "task-f02-feedback-retry",
+        "task-f02-feedback-end"
+      ],
+      "english_text_sha256": {
+        "f02-title": "f33695c6b718e27f1e58d31f8bb63644b26969788a5c7fb2a94ee93238209862",
+        "f02-p01-s01": "7fe72bfbbb0ae25fbd11f832a86ee7cef6b546959b8412be7cd32cdf0a3cee20",
+        "f02-p02-s01": "508564bfdc36e35ac92e42eb527d4cde7e6201da9a7ebe49cb2aa33043e4f674",
+        "f02-p03-s01": "4214f628b126429726974974ed51828d2e690b4537724a0615d865a5ee9c35f0",
+        "f02-p04-s01": "33e0d8c7627f8488ad8b66796504fd0532f2bdc345658eca24fd5ae6959f49f7",
+        "f02-p04-s02": "1d3eee16d0c92347c72f6add0c673823427f0d16afdcd931cbde03d06c817112",
+        "f02-p04-s03": "1055dfb434341d4513992d8ceb80ad952ce557d05f6c9360cb6b6bc17c9d8e5e",
+        "f02-p05-s01": "967706f19f60a887ff575680f7cb775c859ced4bcae255502585add95b2b96d3",
+        "f02-p05-s02": "f41ac714189d24cb8667db7d04899cdece41f8d67cbca3c73209287b7faf97bc",
+        "f02-p06-s01": "920eef7c3b11bc48bed1001e186c045ca3acdf593ea581ef20cf071deb83124f",
+        "f02-p06-s02": "d7e8ca1eb2159820c7488769b4ba075e28cb5b97de008eefd166e0a218359290",
+        "f02-p07-s01": "258a4503d6aace8b3a7de0a2bf045d0eb6c6e1598632c9116bc850dd822afc94",
+        "f02-p08-s01": "cc9b950f9b1eb13649449300876a56d4b1c8924be91dd9cdaeb049fa6f34cb11",
+        "f02-p08-s02": "916fed60978308dd80f6b37caf2c04073f19f0e4db6b63d5404926e1741b7614",
+        "f02-p09-s01": "71e1af7bf32431830d1d57e6b613357aaf4b808fc5322c2420529cc6a0c68e06",
+        "f02-p09-s02": "698522aff4fadea35ed3d1270da079f7fa1a88be93f607f47815d1113c62c3b1",
+        "f02-p09-s03": "e86872dc47cd862af50ebafc052ab08b120fcc09a60de0e72f2c567b23fda89c",
+        "f02-p10-s01": "bb9e395a4a3ccce47f742c8b95bb87d6ca1133ce2d77b3d8c38a2f55c02a09d2",
+        "f02-p01-s01-b": "e3d104da0deb3d4150367a6abbe8e522f5d0f9962e3a2dc2fced325bebc50674",
+        "f02-p02-s01-b": "023762be65a081e3a7122e0f90f78fe0e2bdb77d575d9742c9932965650ee49a",
+        "f02-p03-s01-b": "74420956fa96df77b24ee71b5f5fbcb5dd9bb9c6dbec2f17ce8d6d4c8f45e105",
+        "f02-p04-s01-b": "f819733573b557f84cd1ae0d9a4d4f80e6cc0900538ba63e2f8a31e7f365ac49",
+        "f02-p05-s01-b": "c58abd443f36c07bc6c9d0eb6a835487e138abd46c875e9f9469a7fc7d7f326b",
+        "f02-p06-s01-b": "9c88922ec2bbbfa47dec034d1e818ccf65c7f9daca42c359905fb65982606161",
+        "f02-p06-s02-b": "ad10e6d4ef73e9e62e16ec68061010b9703a042cd374b080677fbe6b3199a713",
+        "f02-p07-s01-b": "913231202054dc048fbca80a20e08f40687dbd5e82c1c26500b81a85cc64ff93",
+        "f02-p08-s01-b": "f6d0cb487bc6e4dedbb65db37f9a4f26d59afbdf57f6b79e2e1c6c0ad30e45b3",
+        "f02-p08-s02-b": "c3d1ad4d019f7edeb82b6e62df4a5a9048e0e9f0943d168e11aeeaa992bec33a",
+        "f02-p09-s01-b": "e9bbdaba35be12b9c43f11f56294e68d048b846c65001ddd16e146835cba2cc8",
+        "f02-p10-s01-b": "81940168518e2f019d484156c7bd0bd35de5502463b5230a194537c786978a14",
+        "task-f02-p01-q": "6124853ed597ba1b60543c074af927668184ee717c46e3192617f8b03d31b104",
+        "task-f02-p02-q": "b4a5fd01e60c9606be2424154b462fb4770672c040c30b754791588d5a5e98a0",
+        "task-f02-p02-a01": "d3a0db98fdf506bfecc331b4d36f8919149d4d7ef8cb7f0215ffc1f3a46d53bf",
+        "task-f02-p02-a02": "fc7573e27fb72067af4a0ef04206b485ff2c3dfa77f582470b7ba398893d5d7d",
+        "task-f02-p03-q": "fb3261956c477eba039e8e101402a54b3ba5b157adfe2df49d157f5dedd833c3",
+        "task-f02-p03-a01": "494439d3b6fbb9cdcbec61faaf08e5a8ec45dae16ee18c8a19f5b813dc7f5b37",
+        "task-f02-p03-a02": "814c32d3007db2b49fbd0808b201345da2da082208b3e9765bb3699ee6a32406",
+        "task-f02-p04-q": "229bf12e10b356de90bd78b2395748db1c0d4303c959cd40568445064b19e81b",
+        "task-f02-p05-q": "0bba289d6924667e7322a729b5c890faa2e8c2f36db5fc28d508a5116c5423a4",
+        "task-f02-p05-a01": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "task-f02-p05-a02": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
+        "task-f02-p06-q": "186b2c73de6e4feb9fd528627693eb6ddf0f5d0ff60626baba51e2bc07aebf22",
+        "task-f02-p07-q": "dfbd676cfca6b9da2dc44922b479476416c5823bbbb901a11c737b6ef63b4263",
+        "task-f02-p07-a01": "814c32d3007db2b49fbd0808b201345da2da082208b3e9765bb3699ee6a32406",
+        "task-f02-p07-a02": "494439d3b6fbb9cdcbec61faaf08e5a8ec45dae16ee18c8a19f5b813dc7f5b37",
+        "task-f02-p08-q": "02e21b7fa2deaa640e6f81cb704354d06372e2f41258159a4a2cd25989b08454",
+        "task-f02-p09-q": "c3d1451110d0eb988c8a74802687e9d0e714de6fc7e8fa8a0f901a00c009ef81",
+        "task-f02-p09-a01": "494439d3b6fbb9cdcbec61faaf08e5a8ec45dae16ee18c8a19f5b813dc7f5b37",
+        "task-f02-p09-a02": "814c32d3007db2b49fbd0808b201345da2da082208b3e9765bb3699ee6a32406",
+        "task-f02-p10-q": "206138d3da86127ea95d37453d1c4cbbf90370787e0319cc6d4be5d242d46e66",
+        "task-f02-p10-a01": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
+        "task-f02-p10-a02": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "word-f02-lion": "ffee89e3ddeb59c589c78e13fdde6702ab73bc0e3510fdaede786890360d3a48",
+        "word-f02-mouse": "55c1520824a84d75076a69c1a4c9dfe03ef400b649fe8c774f68754300946940",
+        "word-f02-net": "a08a0fcbdeafd3c1b3a4b495b9a9c9d96850f08946b52bc0622347d3b6e73b78",
+        "word-f02-rope": "fe4d55b9ffa53044e44726118058bfa77c7a2156b6db92d8b6954a37d82ae0fd",
+        "task-f02-order01-q": "b3232dd7b82409c65ebd78ae05a2acb95ab65f6174251a5f93e23c1f1645851d",
+        "task-f02-order02-q": "b3232dd7b82409c65ebd78ae05a2acb95ab65f6174251a5f93e23c1f1645851d",
+        "task-f02-feedback-correct": "107e58156875742963dac296aab24552fcb41ad39c8a68eb10c83c76e1354471",
+        "task-f02-feedback-retry": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "task-f02-feedback-end": "0d20462f7e52d6188120f9d72f4876449d2f2bf19ad08b7fbfba3e80584fcb9e"
+      }
+    },
+    "story_f03": {
+      "path": "WORK/SOL_1/S100_b020/publish_tree/data/f03_book_v003.json",
+      "sha256": "4c3f951e1d76573c33ab760fadb4ca5cc8e4c9729c705fee20238e4b6d523fee",
+      "text_ids": [
+        "f03-title",
+        "f03-p01-s01",
+        "f03-p02-s01",
+        "f03-p03-s01",
+        "f03-p03-s02",
+        "f03-p04-s01",
+        "f03-p04-s02",
+        "f03-p05-s01",
+        "f03-p06-s01",
+        "f03-p06-s02",
+        "f03-p06-s03",
+        "f03-p07-s01",
+        "f03-p02-s01-b",
+        "f03-p03-s02-b",
+        "f03-p04-s01-b",
+        "f03-p04-s02-b",
+        "f03-p05-s01-b",
+        "f03-p06-s01-b",
+        "f03-p06-s02-b",
+        "f03-p06-s03-b",
+        "f03-p07-s01-b",
+        "task-f03-p01-q",
+        "task-f03-p02-q",
+        "task-f03-p03-q",
+        "task-f03-p04-q",
+        "task-f03-p05-q",
+        "task-f03-p06-q",
+        "task-f03-p07-q",
+        "task-f03-p08-q",
+        "task-f03-p09-q",
+        "task-f03-opt-race",
+        "task-f03-opt-sleep",
+        "task-f03-opt-yes",
+        "task-f03-opt-no",
+        "task-f03-opt-nap",
+        "task-f03-opt-meal",
+        "task-f03-opt-tortoise",
+        "task-f03-opt-fox",
+        "task-f03-opt-near",
+        "task-f03-opt-far",
+        "task-f03-opt-hare",
+        "word-f03-hare",
+        "word-f03-tortoise",
+        "word-f03-fox",
+        "word-f03-goal",
+        "task-f03-order-q",
+        "task-f03-feedback-correct",
+        "task-f03-feedback-retry",
+        "task-f03-feedback-end"
+      ],
+      "english_text_sha256": {
+        "f03-title": "0c68c62093493b9b73af7f849f1c0108e73aae70d02005b7124b51efe088fcf1",
+        "f03-p01-s01": "663ae0b719c2db5467032ff9c0ee84265b28cd5ada3d08c0da3d1bd814abaed4",
+        "f03-p02-s01": "247e70874aa26bbcc90a41c763a88576812d06abc262ef0178d7c01504af3eba",
+        "f03-p03-s01": "47c47c95a4af688a89828715f1e429b68cc1cbb4d0457385c96b74bb24c1498a",
+        "f03-p03-s02": "0b12ad6292b74fe5891937e405fb9947aaf069c28f3eee8c37c855ca332cc97d",
+        "f03-p04-s01": "de8c8515cae22235b9e10fe153b849d61743cb4688bcb7f3a477c1b0c377ee87",
+        "f03-p04-s02": "0b40ba0a6e9813921e7618ad2e7759b8724e9861acd07b79aab70af25b998f27",
+        "f03-p05-s01": "bc11b454408c011f1d9f008411dce12142b1e447e1ad765a7b9fdf0a47d404a6",
+        "f03-p06-s01": "8c785387e25aed567f5bac1475d70e5738c1c4d81bd4fdcab4e86177b5d6d4fc",
+        "f03-p06-s02": "ce0b4cebf23da3ced41bcb6197c80b434f1d398ca2691df43ccad2e4aa8b75bf",
+        "f03-p06-s03": "6c94bdf368be2a6bb35a1bf85644e3b21b72587ff180325b6eda23c8436f9e9f",
+        "f03-p07-s01": "dfb4e1c570af36a6d67e23f511519d119ec94d01ab2df52ee9efb9cf0746058d",
+        "f03-p02-s01-b": "80ffa63e32bf5bdbf7ce00fc8c109ca6addde980ff8446260ab70c63c8ab08e2",
+        "f03-p03-s02-b": "0903a8668a9ec0c34b2bc22323f94acfc506b3e76e14d43d0c7fcebf6737d6cf",
+        "f03-p04-s01-b": "62853e2ec3f7420a69d78c1acc1e70610ff3e4a9946bc0640aee84c532f6e86f",
+        "f03-p04-s02-b": "5b0bb0eaf5122a063e2f6838ad9406525584ce705bbcdadbd5379c465d019722",
+        "f03-p05-s01-b": "62988fa346efca67db9856f137ae0fe5ba1699db83a7913f134d02dad47d744e",
+        "f03-p06-s01-b": "50800655d44c06fe8610ee6956be1fde946e38d00bc8ade57f75f2aef635bafb",
+        "f03-p06-s02-b": "0d220cf0fd814c7ba586ccb6ed0d7d3754954972faed3ce6a83b9ae423b638bb",
+        "f03-p06-s03-b": "39927f2506d8eb270130dee1e17b4730fc2c0b2bf8e0e30860e55484d6844daf",
+        "f03-p07-s01-b": "1298d4f6be9165c45cfbd7fde5c699879d4bcce0d9308e98443f746834ae25e4",
+        "task-f03-p01-q": "5e058c3c226e839a5dc651e81fbc9a6bb8b61ddcf4f2ca8a0b791904770a9b16",
+        "task-f03-p02-q": "fb77c4a29537ab942f4afb10105cd819c1ca3c8933f4499ae69725a7fc1cddc6",
+        "task-f03-p03-q": "6b5bf327ba0fdd354c65bbeaa504bb41304cb9747c8151c0809006ac7a44336e",
+        "task-f03-p04-q": "fafe25f5bb7593ff15d6c092d8eef146bf205be4d3b5e82f1543a54f8a312f8d",
+        "task-f03-p05-q": "50683a580f4a6ab9581e8039f12988f4e0583faf6d962a2fd1da84c17433ad16",
+        "task-f03-p06-q": "f1f7c0a77842d952fda9708928ba6e008219374c21119476d240550c07535c39",
+        "task-f03-p07-q": "8df59cdb87184e240aeee295639e099b3fbdf86481d759fb214372033d996e04",
+        "task-f03-p08-q": "0163d44ca0e80be6b6b14ff8ef69fbdb3ddfceacd1f6a694d001c4d62a1e6b6a",
+        "task-f03-p09-q": "771ef0611e9a77199c471394b2edbb4eda01ae3f0e72feb20fe59030227e4094",
+        "task-f03-opt-race": "c17ee9c1f617f89e3a35e6366cee08cd7a3ec5070c515057fbcbd26d9577a115",
+        "task-f03-opt-sleep": "7d4a90fdd7f0e83d91ac70acfc0877d9224fa8ef63d32d6953f05bee6ddc452b",
+        "task-f03-opt-yes": "5f9a2b795615ba6a3d5455fd5624d773fbca5bcd16249c421fd37411dc9837da",
+        "task-f03-opt-no": "38178a20b470cfd18299fb1593dd4ba706f1a83321dac051d01086efd8b7a96f",
+        "task-f03-opt-nap": "89c27ba5d39ef71acf1c8598d24940a267d84407ff76018561f834b9d6269fbd",
+        "task-f03-opt-meal": "ed24b82b8778fcffe17d6ca43b660dcc9a11b5991b4d9a6e57b61459e1f00052",
+        "task-f03-opt-tortoise": "8ff25a9c0198d0877e438a39a235ffd00ee5c32b78d6adca3a2c0ea8ae7fc1ed",
+        "task-f03-opt-fox": "69dfad2f98d7a028b29804e6476505edf3103ef7b1866ac0bc67d634c34d999c",
+        "task-f03-opt-near": "58942f84adb59e7299e4f6b96de6da39f55932f946e8ce1cde98def08471a3c4",
+        "task-f03-opt-far": "54c6583b871c025d7ae2e00b807139daa430d203eba0fed4d0c51af3eaa3d215",
+        "task-f03-opt-hare": "39bcad9ccce9760a256baa4753c0eebeb569dda615d215ed0b1f3b00714c68d6",
+        "word-f03-hare": "593a88b963a3d3b392c709c05b39cab0aa3550b32398127ca5a5694f48da25a6",
+        "word-f03-tortoise": "e62f5c805ff72f8cbe65d95673b08433496cbe49af202f77108ce77a2b7cd9f6",
+        "word-f03-fox": "f55bd2cdfae7972827638f3691a5bc189199d7cff7188d5ead489afdea0e5403",
+        "word-f03-goal": "0304523efff53f243d76dc81b7c271f922292543cead846ee714f066c3331e5f",
+        "task-f03-order-q": "b3232dd7b82409c65ebd78ae05a2acb95ab65f6174251a5f93e23c1f1645851d",
+        "task-f03-feedback-correct": "107e58156875742963dac296aab24552fcb41ad39c8a68eb10c83c76e1354471",
+        "task-f03-feedback-retry": "a0c2cc1374d949943e01a455a7bde5e07ad03af2106124340d4ce4d3da9bded9",
+        "task-f03-feedback-end": "0d20462f7e52d6188120f9d72f4876449d2f2bf19ad08b7fbfba3e80584fcb9e"
+      }
+    },
+    "page": {
+      "path": "WORK/SOL_1/S105/index_cloud.html",
+      "sha256": "5d05a13870256f11deb489089f7485cbc719297d5ba26106e59b61def7d69601"
+    },
+    "policy": {
+      "path": "WORK/ASTRA_1/A130/packet_r19_v003/brain/answer-policy_v006.mjs",
+      "sha256": "5678b6c7bbacfd1b0f7121a71d0396edae955043176876ec6faec7c914d99c18"
+    },
+    "core": {
+      "path": "WORK/ASTRA_1/A130/packet_r19_v003/BRAIN_r19/book-core_v010_r19.mjs",
+      "sha256": "45e2b7716ae0bd9d6a2dbb0bb5745e5b63ecff376f72bf658c76c89b3486d5b6"
+    },
+    "spending": {
+      "path": "WORK/ASTRA_1/A130/packet_r19_v003/BRAIN_r19/spending_v010_r19.mjs",
+      "sha256": "5f46e9d01a5f4d2a20e060f5f0ffe5a2599b2a780fe4cc292f70e56b34dcc2f1"
+    },
+    "order": {
+      "path": "WORK/MANAGER/ORDERS/A132_hebrew_help_texts_v001.md",
+      "sha256": "2d41bf85c31b867fc97a1f0c335925c1dba197475f471c0275ef9d1298cef7e9"
+    }
+  },
+  "rules": {
+    "max_characters": 120,
+    "child_address": "plural; original dialogue between individual story characters stays singular",
+    "allowed_english_button_words": [
+      "Start",
+      "Stories",
+      "Simple words",
+      "Original words",
+      "Back",
+      "Play",
+      "Pause",
+      "Stop",
+      "Next page",
+      "Page before",
+      "Slower",
+      "Faster"
+    ],
+    "canonical_names": {
+      "Fox": "שועל",
+      "Lion": "אריה",
+      "Mouse": "עכברה",
+      "Hare": "ארנב",
+      "Tortoise": "צב"
+    }
+  },
+  "stories": {
+    "f01": {
+      "f01-title": "השועל והענבים",
+      "f01-p01-s01": "יום אחד ראה שועל אשכול ענבים יפה ובשל תלוי על גפן שנמתחה לאורך ענפי עץ.",
+      "f01-p01-s02": "הענבים נראו עומדים להתפקע מרוב מיץ, ופיו של השועל התמלא ריר כשהביט בהם בחשק.",
+      "f01-p02-s01": "האשכול היה תלוי על ענף גבוה, והשועל היה צריך לקפוץ כדי להגיע אליו.",
+      "f01-p02-s02": "בקפיצה הראשונה הוא היה רחוק מאוד מלהגיע אליו.",
+      "f01-p02-s03": "הוא התרחק מעט, רץ וקפץ לעברו, אבל שוב לא הגיע.",
+      "f01-p02-s04": "שוב ושוב הוא ניסה, אבל לשווא.",
+      "f01-p03-s01": "עכשיו הוא התיישב והביט בענבים בגועל.",
+      "f01-p04-s01": "\"איזה טיפש אני\", אמר.",
+      "f01-p04-s02": "\"אני מתיש את עצמי בשביל אשכול ענבים חמוצים שבכלל לא שווה לרצות!\"",
+      "f01-p05-s01": "והוא הלך משם בזלזול גדול מאוד.",
+      "f01-p06-s01": "יש אנשים שמעמידים פנים שהם בזים לדברים שאינם יכולים להשיג ומזלזלים בהם.",
+      "task-touch-grapes": "געו בענבים.",
+      "task-touch-fox": "געו בשועל.",
+      "task-did-he-get": "האם השועל השיג את הענבים?",
+      "task-order": "סדרו את התמונות לפי הסדר.",
+      "task-tired": "האם השועל עייף?",
+      "task-feel": "איך השועל מרגיש?",
+      "task-eat": "האם השועל אכל את הענבים?",
+      "task-really-sour": "האם הענבים באמת חמוצים?",
+      "task-call": "איך השועל מכנה את הענבים?",
+      "f01-q1-cloud": "מה אני רוצה להשיג?",
+      "f01-q2-cloud": "למה אני צריך לקפוץ?",
+      "opt-the-grapes": "הענבים.",
+      "opt-the-tree": "העץ.",
+      "opt-high": "הענבים גבוהים.",
+      "opt-low": "הענבים נמוכים.",
+      "opt-yes": "כן.",
+      "opt-no": "לא.",
+      "opt-happy": "שמח.",
+      "opt-angry": "כועס.",
+      "opt-sweet": "מתוקים.",
+      "opt-sour": "חמוצים.",
+      "opt-cannot-reach": "לא. הוא לא יכול להגיע אליהם.",
+      "opt-they-are-sour": "כן. הם חמוצים.",
+      "fb-well-done": "כן! כל הכבוד.",
+      "fb-try-again": "נסו שוב.",
+      "fb-the-end": "הסוף. כל הכבוד!",
+      "word-fox": "שועל",
+      "word-grapes": "ענבים",
+      "f01-p01-s01-b": "השועל ראה ענבים.",
+      "f01-p01-s02-b": "הוא רצה לאכול את הענבים.",
+      "f01-p02-s01-b": "הענבים היו גבוהים מדי.",
+      "f01-p02-s02-b": "הקפיצה הראשונה שלו הייתה נמוכה מדי.",
+      "f01-p02-s03-b": "הוא רץ, קפץ ושוב לא הגיע.",
+      "f01-p02-s04-b": "הוא ניסה שוב ושוב, אבל לא השיג ענבים.",
+      "f01-p03-s01-b": "הוא התיישב.",
+      "f01-p04-s01-b": "\"איזה טיפש הייתי!\"",
+      "f01-p04-s02-b": "\"הענבים האלה חמוצים!\"",
+      "f01-p05-s01-b": "הוא הלך משם עם האף למעלה.",
+      "f01-p06-s01-b": "יש אנשים שאומרים שהם שונאים דברים שאינם יכולים להשיג."
+    },
+    "f02": {
+      "f02-title": "האריה והעכברה",
+      "f02-p01-s01": "אריה ישן ביער, וראשו הגדול נח על כפותיו.",
+      "f02-p02-s01": "עכברה קטנה וחששנית נתקלה בו פתאום. מרוב פחד ורצון לברוח, היא רצה על אפו של האריה.",
+      "f02-p03-s01": "האריה התעורר מהתנומה והניח בכעס את כפו הענקית על העכברה הזעירה כדי להרוג אותה.",
+      "f02-p04-s01": "\"אל תהרוג אותי!\"",
+      "f02-p04-s02": "התחננה העכברה המסכנה.",
+      "f02-p04-s03": "\"בבקשה תן לי ללכת, ויום אחד בוודאי אחזיר לך טובה.\"",
+      "f02-p05-s01": "המחשבה שעכברה תוכל אי פעם לעזור לו הצחיקה מאוד את האריה.",
+      "f02-p05-s02": "אבל הוא היה נדיב, ובסוף שחרר את העכברה.",
+      "f02-p06-s01": "כעבור כמה ימים, כשארב לטרף ביער, נלכד האריה ברשת של צייד.",
+      "f02-p06-s02": "הוא לא הצליח להשתחרר, ומילא את היער בשאגות כועסות.",
+      "f02-p07-s01": "העכברה זיהתה את קולו ומיד מצאה את האריה נאבק ברשת.",
+      "f02-p08-s01": "היא רצה אל אחד החבלים העבים שקשרו אותו וכרסמה אותו עד שנקרע,",
+      "f02-p08-s02": "ועד מהרה האריה היה חופשי.",
+      "f02-p09-s01": "\"צחקת כשאמרתי שאחזיר לך טובה,\"",
+      "f02-p09-s02": "אמרה העכברה.",
+      "f02-p09-s03": "\"עכשיו אתה רואה שאפילו עכברה יכולה לעזור לאריה.\"",
+      "f02-p10-s01": "מעשה טוב אף פעם אינו לשווא.",
+      "f02-p01-s01-b": "האריה ישן.",
+      "f02-p02-s01-b": "העכברה רצה על אפו.",
+      "f02-p03-s01-b": "האריה הכועס תפס את העכברה.",
+      "f02-p04-s01-b": "העכברה ביקשה ללכת והבטיחה לעזור.",
+      "f02-p05-s01-b": "האריה צחק, אבל שחרר את העכברה.",
+      "f02-p06-s01-b": "האריה היה ברשת.",
+      "f02-p06-s02-b": "הוא צעק.",
+      "f02-p07-s01-b": "העכברה שמעה אותו ומצאה אותו.",
+      "f02-p08-s01-b": "היא נשכה את החבל.",
+      "f02-p08-s02-b": "האריה היה חופשי.",
+      "f02-p09-s01-b": "\"צחקת, אבל אני עזרתי לך!\"",
+      "f02-p10-s01-b": "טוב לב תמיד עוזר.",
+      "task-f02-p01-q": "געו באריה.",
+      "task-f02-p02-q": "על מה רצתי?",
+      "task-f02-p02-a01": "זנבו של האריה.",
+      "task-f02-p02-a02": "אפו של האריה.",
+      "task-f02-p03-q": "מי תפס את העכברה?",
+      "task-f02-p03-a01": "האריה.",
+      "task-f02-p03-a02": "העכברה.",
+      "task-f02-p04-q": "געו בעכברה.",
+      "task-f02-p05-q": "האם האריה שחרר אותה?",
+      "task-f02-p05-a01": "לא.",
+      "task-f02-p05-a02": "כן.",
+      "task-f02-p06-q": "געו ברשת.",
+      "task-f02-p07-q": "מי מצא את האריה?",
+      "task-f02-p07-a01": "העכברה.",
+      "task-f02-p07-a02": "האריה.",
+      "task-f02-p08-q": "געו בחבל.",
+      "task-f02-p09-q": "מי עזר לאריה?",
+      "task-f02-p09-a01": "האריה.",
+      "task-f02-p09-a02": "העכברה.",
+      "task-f02-p10-q": "האם חבר קטן יכול לעזור?",
+      "task-f02-p10-a01": "כן.",
+      "task-f02-p10-a02": "לא.",
+      "word-f02-lion": "אריה",
+      "word-f02-mouse": "עכברה",
+      "word-f02-net": "רשת",
+      "word-f02-rope": "חבל",
+      "task-f02-order01-q": "סדרו את התמונות לפי הסדר.",
+      "task-f02-order02-q": "סדרו את התמונות לפי הסדר.",
+      "task-f02-feedback-correct": "כן! כל הכבוד.",
+      "task-f02-feedback-retry": "נסו שוב.",
+      "task-f02-feedback-end": "הסוף. כל הכבוד!"
+    },
+    "f03": {
+      "f03-title": "הארנב והצב",
+      "f03-p01-s01": "יום אחד לעג הארנב לצב על שהוא איטי כל כך.",
+      "f03-p02-s01": "\"אתה בכלל מגיע לאנשהו?\" שאל בצחוק מלגלג.",
+      "f03-p03-s01": "\"כן\", ענה הצב, \"ואני מגיע מהר יותר ממה שאתה חושב.",
+      "f03-p03-s02": "אתחרה איתך בריצה ואוכיח את זה.\"",
+      "f03-p04-s01": "הרעיון להתחרות בריצה עם הצב הצחיק מאוד את הארנב, אבל הוא הסכים בשביל הכיף.",
+      "f03-p04-s02": "השועל, שהסכים להיות השופט, סימן את המסלול והזניק את הרצים.",
+      "f03-p05-s01": "הארנב נעלם מהעין ונשכב לצד המסלול לנמנם עד שהצב ישיג אותו, כדי להראות לו כמה מגוחך להתחרות בארנב.",
+      "f03-p06-s01": "בינתיים הצב המשיך לאט ובלי לעצור, ואחרי זמן מה עבר ליד המקום שבו ישן הארנב.",
+      "f03-p06-s02": "אבל הארנב המשיך לישון בשלווה. כשסוף סוף התעורר, הצב כבר היה קרוב לקו הסיום.",
+      "f03-p06-s03": "הארנב רץ הכי מהר שיכול, אבל לא הצליח לעקוף את הצב בזמן.",
+      "f03-p07-s01": "לא תמיד המהיר ביותר מנצח במרוץ.",
+      "f03-p02-s01-b": "\"אתה כל כך איטי!\"",
+      "f03-p03-s02-b": "\"אתחרה איתך בריצה!\"",
+      "f03-p04-s01-b": "הארנב הסכים להתחרות בריצה.",
+      "f03-p04-s02-b": "השועל הזניק את המרוץ.",
+      "f03-p05-s01-b": "הארנב נשכב לנמנם.",
+      "f03-p06-s01-b": "הצב עבר ליד הארנב הישן.",
+      "f03-p06-s02-b": "הארנב התעורר. הצב היה קרוב לקו הסיום.",
+      "f03-p06-s03-b": "הארנב רץ, אבל הצב סיים ראשון.",
+      "f03-p07-s01-b": "רצים מהירים לא תמיד מנצחים.",
+      "task-f03-p01-q": "געו בארנב.",
+      "task-f03-p02-q": "מה אעשה?",
+      "task-f03-p03-q": "האם הארנב הסכים להתחרות בריצה?",
+      "task-f03-p04-q": "געו בשועל.",
+      "task-f03-p05-q": "למה הארנב נשכב?",
+      "task-f03-p06-q": "מי עבר ליד הארנב הישן?",
+      "task-f03-p07-q": "איפה היה הצב?",
+      "task-f03-p08-q": "מי סיים ראשון?",
+      "task-f03-p09-q": "האם רצים מהירים תמיד מנצחים?",
+      "task-f03-opt-race": "להתחרות בריצה.",
+      "task-f03-opt-sleep": "לישון.",
+      "task-f03-opt-yes": "כן.",
+      "task-f03-opt-no": "לא.",
+      "task-f03-opt-nap": "כדי לנמנם.",
+      "task-f03-opt-meal": "כדי לאכול ארוחה.",
+      "task-f03-opt-tortoise": "הצב.",
+      "task-f03-opt-fox": "השועל.",
+      "task-f03-opt-near": "קרוב לקו הסיום.",
+      "task-f03-opt-far": "רחוק מקו הסיום.",
+      "task-f03-opt-hare": "הארנב.",
+      "word-f03-hare": "ארנב",
+      "word-f03-tortoise": "צב",
+      "word-f03-fox": "שועל",
+      "word-f03-goal": "קו הסיום",
+      "task-f03-order-q": "סדרו את התמונות לפי הסדר.",
+      "task-f03-feedback-correct": "כן! כל הכבוד.",
+      "task-f03-feedback-retry": "נסו שוב.",
+      "task-f03-feedback-end": "הסוף. כל הכבוד!"
+    }
+  },
+  "fixed": {
+    "server": {
+      "continue_ask": {
+        "en": "Shall we go on, or do you have another question?",
+        "he": "נמשיך, או שיש לכם עוד שאלה?",
+        "source": "policy",
+        "anchor": "export const CONTINUE_ASK=",
+        "line": 2
+      },
+      "no_next_line": {
+        "en": "Okay! What would you like to do now: go on, choose another story, or ask me a question?",
+        "he": "בסדר! מה תרצו לעשות עכשיו: להמשיך, לבחור סיפור אחר או לשאול אותי שאלה?",
+        "source": "policy",
+        "anchor": "export const NO_NEXT_LINE=",
+        "line": 3
+      },
+      "empty_line": {
+        "en": "Sorry, can you ask me that again?",
+        "he": "מצטערת, תוכלו לשאול אותי שוב?",
+        "source": "core",
+        "anchor": "export const EMPTY_LINE =",
+        "line": 13
+      },
+      "refusal_line": {
+        "en": "Sorry, I can't help with that one.",
+        "he": "מצטערת, אני לא יכולה לעזור בזה.",
+        "source": "core",
+        "anchor": "export const REFUSAL_LINE =",
+        "line": 12
+      },
+      "generic_clarification": {
+        "en": "Which story? Say its title or a character.",
+        "he": "איזה סיפור? אמרו את שמו או שם של דמות.",
+        "source": "core",
+        "anchor": "export const GENERIC_CLARIFICATION=",
+        "line": 152
+      },
+      "read_together": {
+        "en": "What would you like to read together?",
+        "he": "מה תרצו לקרוא יחד?",
+        "source": "policy",
+        "anchor": "return titles.length?",
+        "line": 169
+      },
+      "ceiling_line": {
+        "en": "I need a little break. Please ask again later.",
+        "he": "אני צריכה הפסקה קצרה. בבקשה שאלו שוב מאוחר יותר.",
+        "source": "spending",
+        "anchor": "export const CEILING_LINE=",
+        "line": 8
+      },
+      "tell_ask": {
+        "en": "Do you want to tell me something before we start the story?",
+        "he": "תרצו לספר לי משהו לפני שנתחיל את הסיפור?",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed question TELL_ASK"
+      },
+      "start_ask": {
+        "en": "Shall we start the story, or do you want to tell me more?",
+        "he": "נתחיל את הסיפור, או שתרצו לספר לי עוד?",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed question START_ASK"
+      },
+      "start_short": {
+        "en": "Shall we start the story?",
+        "he": "נתחיל את הסיפור?",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed question START_SHORT"
+      },
+      "tell_yes": {
+        "en": "Great, I'm listening! What do you want to tell me?",
+        "he": "מצוין, אני מקשיבה! מה תרצו לספר לי?",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed line TELL_YES, no model"
+      },
+      "tell_no": {
+        "en": "That is fine! You can talk to me any time. Shall we start the story?",
+        "he": "זה בסדר גמור! אפשר לדבר איתי מתי שרוצים. נתחיל את הסיפור?",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed line TELL_NO, no model"
+      },
+      "start_go": {
+        "en": "Let's read it together! Press Start, and I will read you the story.",
+        "he": "בואו נקרא יחד! לחצו על Start, ואקרא לכם את הסיפור.",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed line START_GO, no model"
+      },
+      "start_no": {
+        "en": "Okay! What do you want to talk about?",
+        "he": "בסדר! על מה תרצו לדבר?",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "fixed line START_NO, no model"
+      },
+      "do_slower": {
+        "en": "Okay, slower now.",
+        "he": "בסדר, עכשיו לאט יותר.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_faster": {
+        "en": "Okay, faster now.",
+        "he": "בסדר, עכשיו מהר יותר.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_simple": {
+        "en": "Okay, now with easy words.",
+        "he": "בסדר, עכשיו במילים קלות.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_original": {
+        "en": "Okay, now the words of the old book.",
+        "he": "בסדר, עכשיו המילים של הספר הישן.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_again": {
+        "en": "Sure, I will read it again.",
+        "he": "בטח, אקרא את זה שוב.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_before": {
+        "en": "Okay, one page back.",
+        "he": "בסדר, עמוד אחד אחורה.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_next": {
+        "en": "Here is the next page.",
+        "he": "הנה העמוד הבא.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_go_on": {
+        "en": "Okay, let's go on.",
+        "he": "בסדר, נמשיך.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_start": {
+        "en": "Let's read it together!",
+        "he": "בואו נקרא יחד!",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_stories": {
+        "en": "Here are the stories.",
+        "he": "הנה הסיפורים.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_hebrew_on": {
+        "en": "Okay, here is a line in Hebrew.",
+        "he": "בסדר, הנה שורה בעברית.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_hebrew_off": {
+        "en": "Okay, without Hebrew.",
+        "he": "בסדר, בלי עברית.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_show": {
+        "en": "Look, here!",
+        "he": "תראו, כאן!",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_open_f01": {
+        "en": "Okay, let's open The Fox and the Grapes.",
+        "he": "בסדר, נפתח את \"השועל והענבים\".",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "do_open_f02": {
+        "en": "Okay, let's open The Lion and the Mouse.",
+        "he": "בסדר, נפתח את \"האריה והעכברה\".",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "already_slowest": {
+        "en": "This is the slowest reading already.",
+        "he": "זו כבר הקריאה הכי איטית.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "already_fastest": {
+        "en": "This is the fastest reading already.",
+        "he": "זו כבר הקריאה הכי מהירה.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "already_simple": {
+        "en": "These are the easy words already.",
+        "he": "אלה כבר המילים הקלות.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "which_word": {
+        "en": "Which word is hard for you?",
+        "he": "איזו מילה קשה לכם?",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "already_original": {
+        "en": "These are the words of the old book already.",
+        "he": "אלה כבר המילים של הספר הישן.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "last_page": {
+        "en": "This is the last page.",
+        "he": "זה העמוד האחרון.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "another_story": {
+        "en": "Do you want to hear another story?",
+        "he": "תרצו לשמוע עוד סיפור?",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "first_page": {
+        "en": "This is the first page.",
+        "he": "זה העמוד הראשון.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      },
+      "hebrew_already": {
+        "en": "The Hebrew line is here already.",
+        "he": "השורה בעברית כבר כאן.",
+        "source": "WORK/MANAGER/ORDERS/he_uses_the_book_v002.json"
+      }
+    },
+    "templates": {
+      "guidance_one": {
+        "en": "Would you like {1}?",
+        "he": "תרצו לקרוא את {1}?",
+        "source": "policy",
+        "anchor": "return titles.length?",
+        "slots": "one full title",
+        "line": 169
+      },
+      "guidance_two": {
+        "en": "Would you like {1} or {2}?",
+        "he": "תרצו לקרוא את {1} או את {2}?",
+        "source": "policy",
+        "anchor": "return titles.length?",
+        "slots": "two full titles",
+        "line": 169
+      },
+      "clarify_one": {
+        "en": "Which story do you mean: {1}?",
+        "he": "לאיזה סיפור אתם מתכוונים: {1}?",
+        "source": "core",
+        "anchor": "const line='Which story do you mean: '",
+        "slots": "one full title",
+        "line": 203
+      },
+      "clarify_two": {
+        "en": "Which story do you mean: {1} or {2}?",
+        "he": "לאיזה סיפור אתם מתכוונים: {1} או {2}?",
+        "source": "core",
+        "anchor": "const line='Which story do you mean: '",
+        "slots": "two full titles",
+        "line": 203
+      },
+      "clarify_three": {
+        "en": "Which story do you mean: {1}, {2}, or {3}?",
+        "he": "לאיזה סיפור אתם מתכוונים: {1}, {2} או {3}?",
+        "source": "core",
+        "anchor": "const line='Which story do you mean: '",
+        "slots": "three full titles",
+        "line": 203
+      },
+      "clarify_more": {
+        "en": "Which story do you mean: {1}, {2}, {3}, or another story?",
+        "he": "לאיזה סיפור אתם מתכוונים: {1}, {2}, {3}, או סיפור אחר?",
+        "source": "core",
+        "anchor": "const line='Which story do you mean: '",
+        "slots": "three full titles, then the fixed other-story option",
+        "line": 203
+      },
+      "rotating_pair": {
+        "en": "{1} or {2}, or another story?",
+        "he": "{1} או {2}, או סיפור אחר?",
+        "source": "core",
+        "anchor": "const line=pair=>",
+        "slots": "two full titles",
+        "line": 190
+      }
+    },
+    "titles": {
+      "f01": {
+        "en": "The Fox and the Grapes",
+        "he": "השועל והענבים",
+        "source": "policy",
+        "line": 7
+      },
+      "f02": {
+        "en": "The Lion and the Mouse",
+        "he": "האריה והעכברה",
+        "source": "policy",
+        "line": 7
+      },
+      "f03": {
+        "en": "The Hare and the Tortoise",
+        "he": "הארנב והצב",
+        "source": "policy",
+        "line": 7
+      },
+      "f04": {
+        "en": "The Ants and the Grasshopper",
+        "he": "הנמלים והחגב",
+        "source": "policy",
+        "line": 8
+      },
+      "f05": {
+        "en": "The Shepherd Boy and the Wolf",
+        "he": "הנער הרועה והזאב",
+        "source": "policy",
+        "line": 8
+      },
+      "f06": {
+        "en": "The Fox and the Crow",
+        "he": "השועל והעורב",
+        "source": "policy",
+        "line": 8
+      },
+      "f07": {
+        "en": "The Wolf in Sheep's Clothing",
+        "he": "הזאב בעור כבש",
+        "source": "policy",
+        "line": 8
+      },
+      "f08": {
+        "en": "The Goose and the Golden Egg",
+        "he": "האווזה וביצת הזהב",
+        "source": "policy",
+        "line": 9
+      },
+      "f09": {
+        "en": "The North Wind and the Sun",
+        "he": "רוח הצפון והשמש",
+        "source": "policy",
+        "line": 9
+      },
+      "f10": {
+        "en": "The Crow and the Pitcher",
+        "he": "העורב והכד",
+        "source": "policy",
+        "line": 9
+      },
+      "f11": {
+        "en": "The Dog and His Reflection",
+        "he": "הכלב וההשתקפות שלו",
+        "source": "policy",
+        "line": 9
+      },
+      "f12": {
+        "en": "The Ant and the Dove",
+        "he": "הנמלה והיונה",
+        "source": "policy",
+        "line": 10
+      },
+      "f13": {
+        "en": "The Frogs and the Ox",
+        "he": "הצפרדעים והשור",
+        "source": "policy",
+        "line": 10
+      },
+      "f14": {
+        "en": "The Town Mouse and the Country Mouse",
+        "he": "עכברת העיר ועכברת הכפר",
+        "source": "policy",
+        "line": 10
+      },
+      "f15": {
+        "en": "The Milkmaid and Her Pail",
+        "he": "החולבת והדלי שלה",
+        "source": "policy",
+        "line": 10
+      }
+    },
+    "page": {
+      "start": {
+        "en": "Start",
+        "he": "Start - התחלה",
+        "source": "page",
+        "line": 276,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "stories": {
+        "en": "Stories",
+        "he": "Stories - סיפורים",
+        "source": "page",
+        "line": 239,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "simple_words": {
+        "en": "Simple words",
+        "he": "Simple words - מילים פשוטות",
+        "source": "page",
+        "line": 241,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "original_words": {
+        "en": "Original words",
+        "he": "Original words - מילים מקוריות",
+        "source": "page",
+        "line": 240,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "back": {
+        "en": "Back",
+        "he": "Back - חזרה",
+        "source": "page",
+        "line": 133,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "play": {
+        "en": "Play",
+        "he": "Play - הפעלה",
+        "source": "page",
+        "line": 112,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "pause": {
+        "en": "Pause",
+        "he": "Pause - השהיה",
+        "source": "page",
+        "line": 278,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "stop": {
+        "en": "Stop",
+        "he": "Stop - עצירה",
+        "source": "page",
+        "line": 279,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "next_page": {
+        "en": "Next page",
+        "he": "Next page - העמוד הבא",
+        "source": "page",
+        "line": 280,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "page_before": {
+        "en": "Page before",
+        "he": "Page before - העמוד הקודם",
+        "source": "page",
+        "line": 275,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "slower": {
+        "en": "Slower",
+        "he": "Slower - לאט יותר",
+        "source": "page",
+        "line": 284,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "faster": {
+        "en": "Faster",
+        "he": "Faster - מהר יותר",
+        "source": "page",
+        "line": 286,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "choose_story": {
+        "en": "Choose a story",
+        "he": "בחרו סיפור",
+        "source": "page",
+        "line": 245,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "words_to_read": {
+        "en": "Words to read",
+        "he": "מילים לקריאה",
+        "source": "page",
+        "line": 238,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "reading_controls": {
+        "en": "Reading controls",
+        "he": "כפתורי הקריאה",
+        "source": "page",
+        "line": 273,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "speed": {
+        "en": "Speed",
+        "he": "מהירות",
+        "source": "page",
+        "line": 283,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "danit": {
+        "en": "Danit",
+        "he": "דנית",
+        "source": "page",
+        "line": 58,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "danit_says": {
+        "en": "Danit says",
+        "he": "דנית אומרת",
+        "source": "page",
+        "line": 265,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "character_thinks": {
+        "en": "The character thinks",
+        "he": "הדמות חושבת",
+        "source": "page",
+        "line": 255,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "drag_hint": {
+        "en": "drag me",
+        "he": "גררו אותי",
+        "source": "page",
+        "line": 186,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "move_danit": {
+        "en": "Move Danit: drag, or use the arrow keys",
+        "he": "להזזת דנית: גררו אותה או השתמשו במקשי החצים",
+        "source": "page",
+        "line": 229,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "drag_title": {
+        "en": "Drag to move Danit (arrow keys also move her)",
+        "he": "גררו כדי להזיז את דנית. אפשר להזיז אותה גם בעזרת מקשי החצים",
+        "source": "page",
+        "line": 229,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "put_away": {
+        "en": "Put Danit away",
+        "he": "הסתירו את דנית",
+        "source": "page",
+        "line": 231,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "put_away_loaded": {
+        "en": "Put Danit away (she stays loaded)",
+        "he": "הסתירו את דנית בלי לסגור אותה",
+        "source": "page",
+        "line": 231,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "close_danit": {
+        "en": "Close Danit",
+        "he": "סגרו את דנית",
+        "source": "page",
+        "line": 232,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "open_danit": {
+        "en": "Open Danit",
+        "he": "פתחו את דנית",
+        "source": "page",
+        "line": 236,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "picture": {
+        "en": "Picture",
+        "he": "תמונה",
+        "source": "page",
+        "line": 7,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "picture_book": {
+        "en": "Picture book",
+        "he": "ספר תמונות",
+        "source": "page",
+        "line": 7,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "pictures_not_made": {
+        "en": "The pictures for this fable are not made yet.",
+        "he": "התמונות לסיפור הזה עוד לא מוכנות.",
+        "source": "page",
+        "line": 611,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "pictures_pending": {
+        "en": "pictures not made yet",
+        "he": "התמונות עוד לא מוכנות",
+        "source": "page",
+        "line": 1480,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "picture_unavailable": {
+        "en": "Picture unavailable",
+        "he": "התמונה אינה זמינה",
+        "source": "page",
+        "line": 1479,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "fable_unavailable": {
+        "en": "This fable could not be loaded.",
+        "he": "לא הצלחנו לטעון את הסיפור הזה.",
+        "source": "page",
+        "line": 1351,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "demo_mock": {
+        "en": "Demo mock.",
+        "he": "דוגמה להמחשה.",
+        "source": "page",
+        "line": 612,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "privacy": {
+        "en": "Privacy",
+        "he": "פרטיות",
+        "source": "page",
+        "line": 1880,
+        "modality": "display_or_accessibility_not_Danit_speech"
+      },
+      "no_press_reminder": {
+        "en": "No need to press again. Just talk.",
+        "he": "לא צריך ללחוץ שוב. פשוט דברו.",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "written only, never spoken"
+      }
+    },
+    "danit": {
+      "trial_heard": {
+        "en": "I heard you!",
+        "he": "שמעתי אתכם!",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_not_heard": {
+        "en": "I did not hear you.",
+        "he": "לא שמעתי אתכם.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_once_more": {
+        "en": "Let's try once more.",
+        "he": "בואו ננסה עוד פעם.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_say_hi": {"en": "Say Hi Danit, and tell me your name.", "he": "תגידו היי דנית, ותגידו לי איך קוראים לכם."},
+      "trial_press": {
+        "en": "Press the blue button, say Hi Danit, and press it again.",
+        "he": "לחצו על הכפתור הכחול, תגידו היי דנית, ולחצו עליו שוב.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_say": {
+        "en": "Say Hi Danit.",
+        "he": "תגידו: היי דנית.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_fine": {
+        "en": "That is OK.",
+        "he": "זה בסדר.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_type": {
+        "en": "You can type to me, or press Start for the story.",
+        "he": "אפשר לכתוב לי, או ללחוץ על Start ולהתחיל את הסיפור.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "trial_no_mic": {
+        "en": "I can't hear you, because the microphone is not working.",
+        "he": "אני לא שומעת אתכם, כי המיקרופון לא עובד.",
+        "source": "float c004, the small experiment at the beginning"
+      },
+      "hands_listening": {
+        "en": "I am listening.",
+        "he": "אני מקשיבה.",
+        "source": "float c010, optional local hands-free speech"
+      },
+      "hands_more": {
+        "en": "Or shall I go on?",
+        "he": "או שאמשיך?",
+        "source": "float c010, optional local hands-free speech"
+      },
+      "hands_think": {
+        "en": "Let me think.",
+        "he": "תנו לי לחשוב.",
+        "source": "float c010, optional local hands-free speech"
+      },
+      "hands_see": {
+        "en": "Hmm, let me see.",
+        "he": "המם, בואו נראה.",
+        "source": "float c010, optional local hands-free speech"
+      },
+      "hands_lost": {
+        "en": "Sorry, I missed that.",
+        "he": "סליחה, לא שמעתי טוב.",
+        "source": "float c013, a sentence she did not understand"
+      },
+      "hands_again": {
+        "en": "Please say it again.",
+        "he": "אמרו את זה שוב, בבקשה.",
+        "source": "float c013, a sentence she did not understand"
+      },
+      "hands_english": {
+        "en": "I understand only English.",
+        "he": "אני מבינה רק אנגלית.",
+        "source": "float c013, a sentence she did not understand"
+      },
+      "hands_other_words": {
+        "en": "Could you say it in other words?",
+        "he": "אפשר להגיד את זה באנגלית במילים אחרות, או לכתוב לי.",
+        "source": "float c013, a sentence she did not understand"
+      },
+      "heard_no_press": {
+        "en": "You don't need to press the button again.",
+        "he": "לא צריך ללחוץ שוב על הכפתור.",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "says heard"
+      },
+      "heard_just_talk": {
+        "en": "Just talk to me.",
+        "he": "פשוט דברו איתי.",
+        "source": "WORK/MANAGER/ORDERS/he_warm_beginning_v003.json",
+        "use": "says heard"
+      }
+    }
+  },
+  "template_notes": "Numbered slots are data placeholders for the corresponding Hebrew full titles, not runnable interpolation. No slots are sent to a child by this task.",
+  "coverage_notes": [
+    "All 161 live story text IDs, including alternatives and feedback, retain their meaning. Wrong answer choices remain wrong choices.",
+    "Seven introduction sentences follow exact S105 English order.",
+    "Seven fixed public spoken server lines plus seven finite title-choice templates and all 15 full titles.",
+    "Thirty-four book-page labels/messages are marked display/accessibility, not spoken replies.",
+    "Model-generated answers, technical HTTP errors, diagnostic strings, credits and the test-only echo mode are not fixed public speech translations.",
+    "No avatar-owned control text is silently added; those are outside this book-page task."
+  ],
+  "review_notes": [
+    {
+      "id": "f01-p04-s02",
+      "selected": "lo shave lirtzot",
+      "alternative": "lo shave livhot bahem",
+      "reason": "gaping for: desirability versus a literal staring idiom"
+    },
+    {
+      "id": "f02-p10-s01-b",
+      "selected": "tov lev tamid azar",
+      "alternative": "tov lev tamid ozer",
+      "reason": "Preserve the source past tense rather than smooth it into a timeless present."
+    },
+    {
+      "id": "f03-p04-s02",
+      "selected": "simen et ha-maslul",
+      "alternative": "simen et ha-merchak",
+      "reason": "marked the distance: natural race-course wording versus literal distance wording"
+    }
+  ],
+  "introductions": [
+    {
+      "id": "button_b021",
+      "rows": [
+        {
+          "en": "Hello and welcome!",
+          "he": "שלום וברוכים הבאים!",
+          "source": "page",
+          "line": 2051
+        },
+        {
+          "en": "I'm Danit.",
+          "he": "אני דנית.",
+          "source": "page",
+          "line": 2051
+        },
+        {
+          "en": "Let's go through this story together and talk about it.",
+          "he": "בואו נעבור יחד על הסיפור ונדבר עליו.",
+          "source": "page",
+          "line": 2051
+        },
+        {
+          "en": "Before we start, do you want to tell me something?",
+          "he": "לפני שמתחילים, תרצו לספר לי משהו?",
+          "source": "page",
+          "line": 2051
+        },
+        {
+          "en": "Maybe your name?",
+          "he": "אולי איך קוראים לכם?",
+          "source": "page",
+          "line": 2051
+        },
+        {
+          "en": "Press the blue button, talk, and press it again when you finish.",
+          "he": "לחצו על הכפתור הכחול, דברו, ולחצו עליו שוב כשתסיימו.",
+          "source": "page",
+          "line": 2051
+        },
+        {
+          "en": "Or press Start for the story.",
+          "he": "או לחצו על Start כדי להתחיל את הסיפור.",
+          "source": "page",
+          "line": 2051
+        }
+      ]
+    },
+    {
+      "id": "hands_c002",
+      "rows": [
+        {
+          "en": "Hello and welcome!",
+          "he": "שלום וברוכים הבאים!"
+        },
+        {
+          "en": "I'm Danit.",
+          "he": "אני דנית."
+        },
+        {
+          "en": "Let's go through this story together and talk about it.",
+          "he": "בואו נעבור יחד על הסיפור ונדבר עליו."
+        },
+        {
+          "en": "Before we start, do you want to tell me something?",
+          "he": "לפני שמתחילים, תרצו לספר לי משהו?"
+        },
+        {
+          "en": "Maybe your name?",
+          "he": "אולי איך קוראים לכם?"
+        },
+        {
+          "en": "Press the blue button once, and then just talk to me.",
+          "he": "לחצו פעם אחת על הכפתור הכחול, ואז פשוט דברו איתי."
+        },
+        {
+          "en": "Or press Start for the story.",
+          "he": "או לחצו על Start כדי להתחיל את הסיפור."
+        }
+      ]
+    },
+    {
+      "id": "button_c004",
+      "rows": [
+        {
+          "en": "Hello and welcome!",
+          "he": "שלום וברוכים הבאים!"
+        },
+        {
+          "en": "I'm Danit.",
+          "he": "אני דנית."
+        },
+        {
+          "en": "Let's go through this story together and talk about it.",
+          "he": "בואו נעבור יחד על הסיפור ונדבר עליו."
+        },
+        {
+          "en": "Before we start, let's do a small experiment together.",
+          "he": "לפני שמתחילים, בואו נעשה יחד ניסוי קטן."
+        },
+        {
+          "en": "You will press the blue button, say Hi Danit, and tell me your name.",
+          "he": "תלחצו על הכפתור הכחול, תגידו היי דנית, ותגידו לי איך קוראים לכם."
+        },
+        {
+          "en": "Then you press the blue button again.",
+          "he": "ואז תלחצו שוב על הכפתור הכחול."
+        },
+        {
+          "en": "I will tell you if I heard you or not. OK?",
+          "he": "אני אגיד לכם אם שמעתי אתכם או לא. בסדר?"
+        }
+      ]
+    },
+    {
+      "id": "hands_c004",
+      "rows": [
+        {
+          "en": "Hello and welcome!",
+          "he": "שלום וברוכים הבאים!"
+        },
+        {
+          "en": "I'm Danit.",
+          "he": "אני דנית."
+        },
+        {
+          "en": "Let's go through this story together and talk about it.",
+          "he": "בואו נעבור יחד על הסיפור ונדבר עליו."
+        },
+        {
+          "en": "Before we start, let's do a small experiment together.",
+          "he": "לפני שמתחילים, בואו נעשה יחד ניסוי קטן."
+        },
+        {
+          "en": "Press the blue button once, say Hi Danit, and tell me your name.",
+          "he": "לחצו פעם אחת על הכפתור הכחול, תגידו היי דנית, ותגידו לי איך קוראים לכם."
+        },
+        {
+          "en": "I will tell you if I heard you or not. OK?",
+          "he": "אני אגיד לכם אם שמעתי אתכם או לא. בסדר?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "format_version": 1,
+  "stories": [
+    {
+      "id": "f01",
+      "title": "The Fox and the Grapes",
+      "data_file": "data/f01_book_v004.json",
+      "cover_picture": "pictures/f01/pics/ai_A_words_only_v001.png",
+      "pictures_made": true
+    },
+    {
+      "id": "f02",
+      "title": "The Lion and the Mouse",
+      "data_file": "data/f02_book_v004.json",
+      "cover_picture": "pictures/f02/f02_page01_v001.png",
+      "pictures_made": true
+    },
+    {
+      "id": "f03",
+      "title": "The Hare and the Tortoise",
+      "data_file": "data/f03_book_v003.json",
+      "cover_picture": null,
+      "pictures_made": false
+    }
+  ]
+}

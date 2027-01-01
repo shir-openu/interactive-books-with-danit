@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy - Interactive Books with Danit</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;max-width:700px;margin:40px auto;padding:0 20px;line-height:1.7;color:#333}h1{font-size:24px}h2{font-size:18px;margin-top:28px}p{margin:12px 0}</style>
+</head>
+<body>
+<h1>Privacy</h1>
+<p><strong>Interactive Books with Danit</strong> is for children in grades 5-6.</p>
+<p>Last updated: December 30, 2026</p>
+<h2>In short</h2>
+<p>Your voice stays on your device. The book sends the <em>text</em> of your question and information about the page you are reading to its server, which asks an AI service for Danit's answer. The page keeps the conversation only while it is open. This page and its server do not save what you say; the AI service has its own rules (see "Your questions").</p>
+<h2>Your microphone</h2>
+<p>The book opens in &quot;Just talk&quot;. In &quot;Just talk&quot;, press once to open the microphone; it stays open while the book listens, shown by a red dot on Danit's button. To close it, press the button while Danit is listening; while she speaks or thinks, the first press only stops her.</p>
+<p>It also closes by itself: when you hide Danit; when you hide, minimise or close the page; after about three quiet minutes in which Danit is not busy either; when you have spoken 25 questions without any press, key or touch and speak again (that one is not sent); when Danit tells you that today's questions are used up; when three spoken questions in a row fail (being asked to wait a moment does not count); when the microphone is taken away; and when Danit keeps hearing her own voice. Saying "Stop" and the button "New conversation" do not close it. Words that other people say near the computer can then also become a question to Danit. The sound stays in your browser and is not saved; only the recognised words are sent.</p>
+<p>Choose &quot;Press to talk&quot; in the top line to use the other way: press the blue button to start speaking, then press it again to finish; the microphone is open only between those two presses. Your speech is turned into text inside your own browser. The sound itself is not sent anywhere and is not saved.</p>
+<p>In the version without presses, after eight quiet seconds Danit may ask whether to go on, or say &quot;Let me think.&quot; while her answer is being prepared; these lines are spoken on this computer and add nothing that is sent or saved. Hiding or closing Danit switches the microphone off at once.</p>
+<h2>Your questions</h2>
+<p>When you begin to speak, press Talk, type or open the microphone, the page may send its answering server an empty message to wake it, even if you do not send a question afterwards. It contains none of your words, and while Danit stays open the page waits about three minutes after a wake message or an answer before sending another. As with any message, the server sees your IP address, but it does not count this as a question.</p>
+<p>The text of your question, together with the earlier lines of the same conversation (at most twenty lines in all), is sent to a small server that belongs to this page (hosted by Vercel). The server at <code>https://danit-brain.vercel.app/book/api/chat</code> passes the text and the book page information to the Claude API of Anthropic, which writes Danit's short answer. The server keeps no record of what you say or of the answers; its log holds technical figures only (time, sizes, speed, the story's number, the kind of question, and whether it was spoken or typed). Anthropic handles the text under its own terms and privacy policy.</p>
+<p>The page also sends a random number made for the browser tab and whether the question was spoken or typed. The server uses the number to pace the questions and to follow the conversation. Next to it, the server keeps in its working memory which story you are reading and short check codes made from the questions and the answers, not the words themselves. It uses these codes for about ten minutes and clears old ones when it next has work to do. None of this is saved; it is gone when the server program ends. "New conversation" clears the conversation shown in the page, and it is not sent with later questions. In the version without presses, the page keeps Danit's last spoken words in working memory to tell her voice from yours; &quot;New conversation&quot; clears those old words after about two seconds have passed since her last sound. Closing the tab ends the conversation in the page and its working memory; it does not erase what was already sent.</p>
+<h2>Your name, and private things</h2>
+<p>Before the story Danit asks you to say Hi Danit and your name, as a small test of the microphone. You do not have to: you can just start the story. A first name is enough, and a made-up name is just as good. The words the book hears in this test, also a name, are part of the conversation and are sent in the same way as your questions. This page and its server do not save them.</p>
+<p>Danit is told not to ask for anything else about you. Please do not tell her your family name, address, school, phone number, passwords, health details or private information about yourself or other people.</p>
+<h2>Downloads and your IP address</h2>
+<p>The page downloads its parts from several hosts: this page and the 3D model from GitHub Pages, program libraries from jsDelivr, the voice and speech models from Hugging Face. Like every web server, each of them and the answering server see your IP address. The answering server also holds it in its working memory, to count the questions of one day for each visitor. It clears old entries when it next has work to do, and all of them are gone when the server program ends.</p>
+<h2>What stays on your device</h2>
+<p>Your browser keeps the downloaded models (several hundred megabytes) so that the next visit is fast, and four small marks: where you put Danit on the page, whether her text is shown, whether the Hebrew help line is shown, and the result of the Sound check. Until you close the tab it also keeps the random number of the tab. Clearing the site data in your browser removes them.</p>
+<p>The Sound check result stays on this device and can make Danit wait a little longer before she speaks. It is not sent anywhere and is not part of your conversation.</p>
+<h2>No account, no cookies, no advertising</h2>
+<p>The page needs no registration, sets no cookies, and uses no analytics or advertising services.</p>
+<h2>Changes</h2>
+<p>If this text changes, the new text and its date appear on this page.</p>
+<h2>Contact</h2>
+<p>Questions about this page: through its GitHub repository,</p>
+<p><a href="https://github.com/shir-openu/interactive-books-with-danit">https://github.com/shir-openu/interactive-books-with-danit</a></p>
+<p style="margin-top:36px;color:#777;font-size:14px">&copy; Shir Sivroni &middot; <a href="./">Back to the book</a></p>
+</body>
+</html>

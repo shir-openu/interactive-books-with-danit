@@ -1,0 +1,1155 @@
+{
+  "format_version": 1,
+  "fable": "f01",
+  "title": "The Fox and the Grapes",
+  "picture_base": "pictures/f01",
+  "things": [
+    {
+      "key": "fox",
+      "kind": "character",
+      "word": "fox",
+      "id": "word-fox",
+      "triggers": [
+        "fox"
+      ]
+    },
+    {
+      "key": "grapes",
+      "kind": "object",
+      "word": "grapes",
+      "id": "word-grapes",
+      "triggers": [
+        "grapes",
+        "bunch"
+      ]
+    }
+  ],
+  "texts": {
+    "f01-title": "The Fox and the Grapes",
+    "f01-p01-s01": "A Fox one day spied a beautiful bunch of ripe grapes hanging from a vine trained along the branches of a tree.",
+    "f01-p01-s02": "The grapes seemed ready to burst with juice, and the Fox's mouth watered as he gazed longingly at them.",
+    "f01-p02-s01": "The bunch hung from a high branch, and the Fox had to jump for it.",
+    "f01-p02-s02": "The first time he jumped he missed it by a long way.",
+    "f01-p02-s03": "So he walked off a short distance and took a running leap at it, only to fall short once more.",
+    "f01-p02-s04": "Again and again he tried, but in vain.",
+    "f01-p03-s01": "Now he sat down and looked at the grapes in disgust.",
+    "f01-p04-s01": "\"What a fool I am,\" he said.",
+    "f01-p04-s02": "\"Here I am wearing myself out to get a bunch of sour grapes that are not worth gaping for.\"",
+    "f01-p05-s01": "And off he walked very, very scornfully.",
+    "f01-p06-s01": "There are many who pretend to despise and belittle that which is beyond their reach.",
+    "task-touch-grapes": "Touch the grapes.",
+    "task-touch-fox": "Touch the Fox.",
+    "task-did-he-get": "Did the Fox get the grapes?",
+    "task-order": "Put the pictures in order.",
+    "task-tired": "Is the Fox tired?",
+    "task-feel": "How does the Fox feel?",
+    "task-eat": "Did the Fox eat the grapes?",
+    "task-really-sour": "Are the grapes really sour?",
+    "task-call": "What does the Fox call the grapes?",
+    "f01-q1-cloud": "What do I want to get?",
+    "f01-q2-cloud": "Why do I have to jump?",
+    "opt-the-grapes": "The grapes.",
+    "opt-the-tree": "The tree.",
+    "opt-high": "The grapes are high.",
+    "opt-low": "The grapes are low.",
+    "opt-yes": "Yes.",
+    "opt-no": "No.",
+    "opt-happy": "Happy.",
+    "opt-angry": "Angry.",
+    "opt-sweet": "Sweet.",
+    "opt-sour": "Sour.",
+    "opt-cannot-reach": "No. He cannot reach them.",
+    "opt-they-are-sour": "Yes. They are sour.",
+    "fb-well-done": "Yes! Well done.",
+    "fb-try-again": "Try again.",
+    "fb-the-end": "The end. Well done!",
+    "word-fox": "fox",
+    "word-grapes": "grapes",
+    "f01-p01-s01-b": "The Fox saw some grapes.",
+    "f01-p01-s02-b": "He wanted to eat the grapes.",
+    "f01-p02-s01-b": "The grapes were too high.",
+    "f01-p02-s02-b": "His first jump was too low.",
+    "f01-p02-s03-b": "He ran, jumped and missed again.",
+    "f01-p02-s04-b": "He tried and tried, but got no grapes.",
+    "f01-p03-s01-b": "He sat down.",
+    "f01-p04-s01-b": "\"I was so silly!\"",
+    "f01-p04-s02-b": "\"Those grapes are sour!\"",
+    "f01-p05-s01-b": "He walked away with his nose up.",
+    "f01-p06-s01-b": "Some people say they hate things they cannot get."
+  },
+  "pages": [
+    {
+      "key": "p1",
+      "pic": "pics/ai_A_words_only_v001.png",
+      "fy": 50,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-title",
+            "title": true
+          },
+          {
+            "id": "f01-p01-s01"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-title",
+            "title": true
+          },
+          {
+            "id": "f01-p01-s01-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            33,
+            44
+          ]
+        },
+        "mouth": {
+          "fox": [
+            29.5,
+            43
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47.5,
+            54
+          ]
+        },
+        "say": {
+          "fox": [
+            47,
+            30
+          ]
+        },
+        "tags": {
+          "fox": [
+            20,
+            81
+          ],
+          "grapes": [
+            45,
+            26
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              37,
+              20.5
+            ],
+            "r": [
+              7.5,
+              14
+            ]
+          },
+          "fox": {
+            "c": [
+              19,
+              60
+            ],
+            "r": [
+              16,
+              38
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "fox",
+        "id": "f01-q1-cloud",
+        "options": [
+          {
+            "id": "opt-the-grapes",
+            "ok": true
+          },
+          {
+            "id": "opt-the-tree"
+          }
+        ]
+      }
+    },
+    {
+      "key": "p2",
+      "pic": "pics/f01_page02_v002.png",
+      "fy": 50,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p01-s02"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p01-s02-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            30,
+            36
+          ]
+        },
+        "mouth": {
+          "fox": [
+            35.5,
+            61
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            76
+          ]
+        },
+        "say": {
+          "fox": [
+            48,
+            74
+          ]
+        },
+        "tags": {
+          "fox": [
+            23,
+            86
+          ],
+          "grapes": [
+            54.5,
+            30
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              40.4,
+              31.9
+            ],
+            "r": [
+              9.5,
+              20.8
+            ]
+          },
+          "fox": {
+            "c": [
+              20.3,
+              59.7
+            ],
+            "r": [
+              18,
+              40.3
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "touch",
+        "by": "danit",
+        "id": "task-touch-grapes",
+        "target": "grapes"
+      }
+    },
+    {
+      "key": "p3",
+      "pic": "pics/f01_page03_v001.png",
+      "fy": 48.5,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p02-s01"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p02-s01-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            28.5,
+            63.5
+          ]
+        },
+        "mouth": {
+          "fox": [
+            31,
+            73.5
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            42
+          ]
+        },
+        "say": {
+          "fox": [
+            47,
+            52
+          ]
+        },
+        "tags": {
+          "fox": [
+            19,
+            83
+          ],
+          "grapes": [
+            44.5,
+            12.5
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              36.6,
+              12
+            ],
+            "r": [
+              5.5,
+              9.5
+            ]
+          },
+          "fox": {
+            "c": [
+              21.3,
+              75
+            ],
+            "r": [
+              13.5,
+              19
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "fox",
+        "id": "f01-q2-cloud",
+        "options": [
+          {
+            "id": "opt-low"
+          },
+          {
+            "id": "opt-high",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "p4",
+      "pic": "pics/f01_page04_v001.png",
+      "fy": 45,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p02-s02"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p02-s02-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            27,
+            32
+          ]
+        },
+        "mouth": {
+          "fox": [
+            29.6,
+            41
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            58
+          ]
+        },
+        "say": {
+          "fox": [
+            47,
+            55
+          ]
+        },
+        "tags": {
+          "fox": [
+            25.5,
+            60
+          ],
+          "grapes": [
+            45.5,
+            14.5
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              37.7,
+              14
+            ],
+            "r": [
+              6,
+              10.5
+            ]
+          },
+          "fox": {
+            "c": [
+              23.4,
+              54.8
+            ],
+            "r": [
+              15,
+              25.5
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "danit",
+        "id": "task-did-he-get",
+        "options": [
+          {
+            "id": "opt-yes"
+          },
+          {
+            "id": "opt-no",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "p5",
+      "pic": "pics/f01_page05_v001.png",
+      "fy": 50,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p02-s03"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p02-s03-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            33,
+            30
+          ]
+        },
+        "mouth": {
+          "fox": [
+            40.5,
+            43
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            64
+          ]
+        },
+        "say": {
+          "fox": [
+            50,
+            62
+          ]
+        },
+        "tags": {
+          "fox": [
+            25,
+            68
+          ],
+          "grapes": [
+            38,
+            24
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              47.5,
+              24
+            ],
+            "r": [
+              5.5,
+              11.5
+            ]
+          },
+          "fox": {
+            "c": [
+              26.6,
+              51.8
+            ],
+            "r": [
+              21,
+              23.5
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "touch",
+        "by": "danit",
+        "id": "task-touch-fox",
+        "target": "fox"
+      }
+    },
+    {
+      "key": "p6",
+      "pic": "pics/f01_page06_v002.png",
+      "fy": 50,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p02-s04"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p02-s04-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            34.4,
+            63
+          ]
+        },
+        "mouth": {
+          "fox": [
+            41,
+            81
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            45
+          ]
+        },
+        "say": {
+          "fox": [
+            50,
+            50
+          ]
+        },
+        "tags": {
+          "fox": [
+            24,
+            60
+          ],
+          "grapes": [
+            45.5,
+            21
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              36.6,
+              20.8
+            ],
+            "r": [
+              6,
+              12
+            ]
+          },
+          "fox": {
+            "c": [
+              28,
+              75
+            ],
+            "r": [
+              22.5,
+              13
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "danit",
+        "id": "task-tired",
+        "options": [
+          {
+            "id": "opt-yes",
+            "ok": true
+          },
+          {
+            "id": "opt-no"
+          }
+        ]
+      }
+    },
+    {
+      "key": "p7",
+      "pic": "pics/f01_page07_v001.png",
+      "fy": 51.5,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p03-s01"
+          },
+          {
+            "id": "f01-p04-s01",
+            "seg": [
+              [
+                "say",
+                5,
+                "fox"
+              ],
+              [
+                "cap",
+                2
+              ]
+            ]
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p03-s01-b"
+          },
+          {
+            "id": "f01-p04-s01-b",
+            "seg": [
+              [
+                "say",
+                4,
+                "fox"
+              ]
+            ]
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            18.5,
+            33
+          ]
+        },
+        "mouth": {
+          "fox": [
+            30.2,
+            50.5
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            62
+          ]
+        },
+        "say": {
+          "fox": [
+            44,
+            39
+          ]
+        },
+        "tags": {
+          "fox": [
+            20,
+            72
+          ],
+          "grapes": [
+            36.5,
+            20
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              26.2,
+              20.2
+            ],
+            "r": [
+              5.7,
+              11
+            ]
+          },
+          "fox": {
+            "c": [
+              18.1,
+              60
+            ],
+            "r": [
+              14.5,
+              32
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "danit",
+        "id": "task-feel",
+        "options": [
+          {
+            "id": "opt-happy"
+          },
+          {
+            "id": "opt-angry",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "p8",
+      "pic": "pics/f01_page08_v001.png",
+      "fy": 52,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p04-s02",
+            "seg": [
+              [
+                "say",
+                19,
+                "fox"
+              ]
+            ]
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p04-s02-b",
+            "seg": [
+              [
+                "say",
+                4,
+                "fox"
+              ]
+            ]
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            28.1,
+            33
+          ]
+        },
+        "mouth": {
+          "fox": [
+            38.6,
+            49.3
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            62
+          ]
+        },
+        "say": {
+          "fox": [
+            56,
+            44
+          ]
+        },
+        "tags": {
+          "fox": [
+            22,
+            72
+          ],
+          "grapes": [
+            30,
+            21
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              20.2,
+              21.1
+            ],
+            "r": [
+              5.4,
+              11.5
+            ]
+          },
+          "fox": {
+            "c": [
+              22.5,
+              59.5
+            ],
+            "r": [
+              17,
+              34
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "danit",
+        "id": "task-call",
+        "options": [
+          {
+            "id": "opt-sweet"
+          },
+          {
+            "id": "opt-sour",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "p9",
+      "pic": "pics/f01_page09_v002.png",
+      "fy": 50,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p05-s01"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p05-s01-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            41.3,
+            28.8
+          ]
+        },
+        "mouth": {
+          "fox": [
+            51.5,
+            39
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            62
+          ]
+        },
+        "say": {
+          "fox": [
+            50,
+            60
+          ]
+        },
+        "tags": {
+          "fox": [
+            32,
+            68
+          ],
+          "grapes": [
+            11,
+            22
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              22.1,
+              21.5
+            ],
+            "r": [
+              5.5,
+              12
+            ]
+          },
+          "fox": {
+            "c": [
+              32.5,
+              55.8
+            ],
+            "r": [
+              20.5,
+              35
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "danit",
+        "id": "task-eat",
+        "options": [
+          {
+            "id": "opt-yes"
+          },
+          {
+            "id": "opt-no",
+            "ok": true
+          }
+        ]
+      }
+    },
+    {
+      "key": "p10",
+      "pic": "pics/f01_page10_v001.png",
+      "fy": 50,
+      "parts": {
+        "original": [
+          {
+            "id": "f01-p06-s01"
+          }
+        ],
+        "simple": [
+          {
+            "id": "f01-p06-s01-b"
+          }
+        ]
+      },
+      "a": {
+        "head": {
+          "fox": [
+            40,
+            63
+          ]
+        },
+        "mouth": {
+          "fox": [
+            37,
+            70
+          ]
+        },
+        "cloud": {
+          "fox": [
+            47,
+            50
+          ]
+        },
+        "say": {
+          "fox": [
+            50,
+            55
+          ]
+        },
+        "tags": {
+          "fox": [
+            46,
+            78
+          ],
+          "grapes": [
+            38,
+            30
+          ]
+        },
+        "targets": {
+          "grapes": {
+            "c": [
+              23.3,
+              27.6
+            ],
+            "r": [
+              8,
+              17.5
+            ]
+          },
+          "fox": {
+            "c": [
+              37.8,
+              74.5
+            ],
+            "r": [
+              6.5,
+              12
+            ]
+          }
+        }
+      },
+      "task": {
+        "kind": "choose",
+        "by": "danit",
+        "id": "task-really-sour",
+        "options": [
+          {
+            "id": "opt-they-are-sour"
+          },
+          {
+            "id": "opt-cannot-reach",
+            "ok": true
+          }
+        ]
+      },
+      "moral": true
+    }
+  ],
+  "order_pages": [
+    {
+      "key": "c1",
+      "after": "p4",
+      "task": {
+        "kind": "order",
+        "by": "danit",
+        "id": "task-order",
+        "show": [
+          2,
+          0,
+          3,
+          1
+        ],
+        "keys": [
+          "p1",
+          "p2",
+          "p3",
+          "p4"
+        ]
+      }
+    },
+    {
+      "key": "c2",
+      "after": "p8",
+      "task": {
+        "kind": "order",
+        "by": "danit",
+        "id": "task-order",
+        "show": [
+          1,
+          3,
+          0,
+          2
+        ],
+        "keys": [
+          "p5",
+          "p6",
+          "p7",
+          "p8"
+        ]
+      }
+    }
+  ],
+  "feedback": {
+    "correct": "fb-well-done",
+    "retry": "fb-try-again",
+    "end": "fb-the-end"
+  },
+  "picture_credit": "Pictures: AI test, not final",
+  "picture_metadata": {
+    "pics/ai_A_words_only_v001.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "7f63104d6e07d5bdd55a290edc009a90c1444d150e247096a9873303ec8dbcd1",
+      "alt_text": "The Fox and the Grapes, story page 1.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page02_v002.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "d340527d1b7745b7a2aab65ee634e29b5ea055a18b8435a5d3d50a4764c59d7e",
+      "alt_text": "The Fox and the Grapes, story page 2.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page03_v001.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "82247051b40c0b74733582c41e8eec82ddd7fadc5a855d02c9bc25b8ed115809",
+      "alt_text": "The Fox and the Grapes, story page 3.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page04_v001.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "17196aba43d5f3b736b31c75e9c2945ff11bd29d2ec49ed19413024f553b829d",
+      "alt_text": "The Fox and the Grapes, story page 4.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page05_v001.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "22dc9840d9f3e56ff5985e9568a78830bbce0f4c1c8b5cbafe12f6fe29e8ed60",
+      "alt_text": "The Fox and the Grapes, story page 5.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page06_v002.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "69f5c30051e4dca4f72203fb9e6a3afc0436d16d5e3c798b929386b906e32ee1",
+      "alt_text": "The Fox and the Grapes, story page 6.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page07_v001.png": {
+      "width": 1672,
+      "height": 941,
+      "sha256": "9113bdf1bc5c23edc53cc5eaa8a1316c0f2de92fd124ecaa798497fbf8c6037d",
+      "alt_text": "The Fox and the Grapes, story page 7.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page08_v001.png": {
+      "width": 1671,
+      "height": 941,
+      "sha256": "f6c200f860dc5813bdac0ad97c52a85816601940d4288502f833748b8106a9f4",
+      "alt_text": "The Fox and the Grapes, story page 8.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page09_v002.png": {
+      "width": 1671,
+      "height": 941,
+      "sha256": "184a1d2efbd2a8017efe129e24b3586a05298ee1d78bcddcfa6cff99fbda7c2f",
+      "alt_text": "The Fox and the Grapes, story page 9.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    },
+    "pics/f01_page10_v001.png": {
+      "width": 1671,
+      "height": 941,
+      "sha256": "b4053ce86fe91f91d53f8c7dd20c9574332a2fbc7ede2391f22356c7d77730ab",
+      "alt_text": "The Fox and the Grapes, story page 10.",
+      "source": {
+        "kind": "existing_approved_AI_test",
+        "public_url": null
+      }
+    }
+  }
+}
